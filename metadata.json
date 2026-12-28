@@ -1,0 +1,6 @@
+{
+  "name": "FS VietBuild — Mô hình TMĐT & Nghiên cứu Khả thi",
+  "description": "Ứng dụng lập Tổng mức đầu tư xây dựng, phân bổ vốn theo kỳ (Tháng/Quý/Năm), phân tích trượt giá, kịch bản độ nhạy và đánh giá hiệu quả tài chính dự án (FS) theo quy định pháp luật Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
